@@ -7,38 +7,49 @@ Monthly Property Rental App
 ## User Flow
 
 *** Tenant Onboarding ***
+
 Tenants submit detailed descriptions of their rental preferences and personal profiles.
 
 *** Landlord Onboarding ***
+
 Landlords provide comprehensive information about their property listings, including rental terms and amenities.
 
 *** Photo Upload Requirement ***
+
 Landlords must upload clear, up-to-date photos of their property. All images expire after 3 months or upon tenant checkout to ensure relevance.
 
 *** AI Matching ***
+
 An intelligent algorithm matches tenants and landlords based on preferences, location, budget, and other key criteria.
 
 *** Video Call Option ***
+
 Both parties can request a video call. If either party accepts, they must suggest at least one available time slot.
 
 🌟 Key Features
 
 Live Face-to-Face Video Calls
+
 Real-time communication to establish trust and ask questions before committing.
 
 Verified Users
+
 ID-verified landlords and tenants to ensure safe, secure interactions.
 
 Photo Expiration Policy
+
 Property photos automatically expire after 3 months or when a tenant moves out.
 
 Minimum Rental Term
+
 All rentals must be for a minimum of one month.
 
 Post-Call Polls
+
 Required feedback from both parties after a video call to maintain quality standards.
 
 AI-Generated Descriptions
+
 Automatically generated property and tenant profiles, with full editing capabilities for accuracy and personalization.
 
 
